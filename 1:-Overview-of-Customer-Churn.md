@@ -1,4 +1,4 @@
-# Customer Churn
+# Definition of customer churn
 
 Customer churn, also termed customer attrition, refers to customers discontinuing their association with a company or ceasing to use its services or products. In the banking sector, customer churn occurs when account holders close their accounts or shift to another bank for their financial requirements. Churn can be voluntary, such as when customers opt to leave due to dissatisfaction or better offerings from competitors, or involuntary, like when a customer relocates to an area where the bank doesn't operate.
 
