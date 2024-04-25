@@ -1,3 +1,6 @@
+# Introduction
+Welcome to DSA3101-Customer-Churn GXSmartChurn's Wiki!
+
 # Project Background
 The project aims to develop predictive models capable of accurately identifying customers who are likely to discontinue their use of the bank's products and services. These models will analyze a wide range of customer-related data points, including transaction history, account activity levels, frequency and types of interactions with the bank, and overall engagement metrics. By examining these data points, the models will uncover patterns and indicators that suggest a customer is at risk of churning.
 
