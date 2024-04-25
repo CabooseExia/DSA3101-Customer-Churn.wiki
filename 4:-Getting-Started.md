@@ -1,1 +1,3 @@
-# Docker stuff for frontend
+# How to run (docker)
+
+# How to use 
