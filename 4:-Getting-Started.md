@@ -1,1 +1,1 @@
-Temporary
+# Docker stuff for frontend
