@@ -1,3 +1,3 @@
 # How to run (docker)
 
-# How to use 
+# How to use (the webpage)
