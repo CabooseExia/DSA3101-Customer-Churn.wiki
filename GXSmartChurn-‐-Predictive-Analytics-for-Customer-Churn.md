@@ -1,6 +1,3 @@
-# Overview
-Welcome to the churn dashboard project wiki page. This document provides an introduction to the project and outlines its objectives and goals.
-
 # Introduction
 The churn dashboard project aims to develop AI-driven predictive models to accurately identify customers who are at risk of discontinuing their use of the bank's products and services. By leveraging various customer-related data points, such as transaction history, account activity levels, and interaction patterns, the model will analyze and identify patterns indicative of potential churn.
 
