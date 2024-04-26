@@ -29,7 +29,6 @@ The points listed below states possible improvements that can be made to our sol
 
 ## Model Improvements
 * Incorporating Additional Data Sources: 
-
 Enhancing the model's predictive accuracy by integrating more diverse datasets.
 
 * Advanced Analytical Techniques: Exploring the use of more complex models or newer machine learning algorithms that could improve predictive performance.
