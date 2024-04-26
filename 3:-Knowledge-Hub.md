@@ -81,7 +81,9 @@ For each algorithm, four models are trained and tuned with the training data, fo
 
 
 # Model Prediction
+
 https://drive.google.com/uc?export=download&id=1Nb87o8eWBkNAdfktKZ4crjKa-Fv083ky
+
 **Probability Estimation:** Each trained model generates probabilities associated with the likelihood of a customer belonging to a particular class. These probabilities are calculated based on the input features and the learned parameters of the model.
 
 **Combination of Probabilities:** The probabilities obtained from the individual models are aggregated to derive a comprehensive assessment. This aggregation involves computing the average probability for each class across the ensemble of models. Consequently, four average probabilities emerge: the average probability of being Active, Reactivated, Dormant, and Churned.
