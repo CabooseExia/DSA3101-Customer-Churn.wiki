@@ -8,7 +8,7 @@ We highly value any feedback and contribution from our users, if you have any su
 In our pursuit of providing the most effective customer churn analysis tool, we have identified several areas where our current dashboard can be improved:
 
 1. Model Accuracy 
-While our models provide a good baseline, their predictive accuracy can vary significantly with underrepresented demographic groups in the training data. This could lead to biased predictions and misinformed decisions.
+> While our models provide a good baseline, their predictive accuracy can vary significantly with underrepresented demographic groups in the training data. This could lead to biased predictions and misinformed decisions.
 
 2. Data Coverage
 Our current dataset only includes customers from Singapore, which limits our understanding and predictive power for users from other regions.
