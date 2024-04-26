@@ -1,7 +1,9 @@
 # Research
 As customer churn prediction is a prevalent problem in many businesses, we did a research on some approaches adopted or experimented by other people. 
 
-In particular, we came across this research article which detailed an experiment on various kinds of machine learning models that work well in predicting customer churn. The experiment was done on 4 different models - Logistic Regression, K-Nearest Neighbors, Stochastic gradient booster, and Random Forest. Below is the table for the result of the models' performances. (insert citation?) (insert image)
+In particular, we came across this research article which detailed an experiment on various kinds of machine learning models that work well in predicting customer churn. The experiment was done on 4 different models - Logistic Regression, K-Nearest Neighbors, Stochastic gradient booster, and Random Forest. Below is the table for the result of the models' performances (Prabadevi, Shalini, & Kavitha, 2023).
+
+![Research Result](https://drive.google.com/uc?export=download&id=1FMC5pPHFCYgUryaQdhkCHpU8WcsqrE4g)
 
 K-Nearest Neighbors had the lowest accuracy out of the 4 models. This could possibly be due to a high dimensionality curse where the model performance deteriorates due to high dimensions of data. As such, we decided to exclude K-Nearest Neighbors.
 
@@ -82,7 +84,7 @@ For each algorithm, four models are trained and tuned with the training data, fo
 
 # Model Prediction
 
-https://drive.google.com/uc?export=download&id=1Nb87o8eWBkNAdfktKZ4crjKa-Fv083ky
+![Active](https://drive.google.com/uc?export=download&id=1Nb87o8eWBkNAdfktKZ4crjKa-Fv083ky)
 
 **Probability Estimation:** Each trained model generates probabilities associated with the likelihood of a customer belonging to a particular class. These probabilities are calculated based on the input features and the learned parameters of the model.
 
