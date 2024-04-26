@@ -12,6 +12,8 @@ Git is a version control system that helps you manage and track changes to your 
 
 [Download Git](https://git-scm.com/downloads)
 
+![Git](https://drive.google.com/uc?export=download&id=1czhXRHszHI1sku21kGvQgRGC5P4K1VCj)
+
 During the installation process, you'll be prompted to configure Git. Make sure to enter your name and email address accurately as this information will be associated with your Git commits.
 
 3. **Install Docker Desktop**:
