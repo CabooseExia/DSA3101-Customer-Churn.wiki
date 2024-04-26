@@ -28,7 +28,7 @@ The current version of the dashboard offers limited customization options for us
 
 ![Improvements](https://drive.google.com/uc?export=download&id=1pS4PNS4RzNQSoNrlRy5v4V2S_r_FnK_r)
 
-The points listed below states possible improvements that can be made to our solution. Please note this list is not exhaustive and can be subjected to future changes:
+The points listed in this section state possible improvements that can be implemented. Please note this list is not exhaustive and can be subjected to future changes:
 
 ## Model Improvements
 * Incorporating Additional Data Sources: 
