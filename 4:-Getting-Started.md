@@ -29,3 +29,5 @@ Docker Desktop allows you to build, share, and run containerized applications. C
 4. **Fork the Repository**:
 
 Forking creates a copy of a repository in your GitHub account. This allows you to freely experiment with changes without affecting the original project. Navigate to the `DSA3101-Customer-Churn` repository, click on the 'Fork' button in the top-right corner of the page, and select your GitHub username as the destination.
+
+![Forking](https://drive.google.com/uc?export=download&id=1wBRW2oX6Gcj7RQvR6Dfwy08PENOdTg67)
