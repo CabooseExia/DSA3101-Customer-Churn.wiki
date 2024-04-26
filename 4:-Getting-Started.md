@@ -11,6 +11,6 @@
 
 ![Engagement Analytics 2](https://drive.google.com/uc?export=download&id=1wrvK9x7qBDLgcq6vPwf3jyBREJoVyYrp)
 
-![Demographics Hub 1](https://drive.google.com/uc?export=download&id=1lpaQueHtiahyFq2vXW_FWWcf0lZ8cO9h)
+![Demographics Hub 1](https://drive.google.com/uc?export=download&id=1dGtS3jejJ0iKAPOcoc_VZDA_1DYbi0OT)
 
-![Demographics Hub 2](https://drive.google.com/uc?export=download&id=1lpaQueHtiahyFq2vXW_FWWcf0lZ8cO9h)
+![Demographics Hub 2](https://drive.google.com/uc?export=download&id=1-stRoDQFGPubPY5BdRS3r3vYQg6mFccu)
