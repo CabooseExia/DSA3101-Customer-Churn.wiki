@@ -27,13 +27,13 @@ Process for the synthesis workflow is as follows:
 
 Lifecycle describes the status of the customer at that point in time, reflective of how much or how often they use GXS. Lifecycle consists of 4 different categories: Active, Reactivated, Dormant, Churned. Definitions is as follows:
 
-1. Active: Previously & Currently active. 
+1. Active: Previously & Currently active
 
 2. Reactivated: Previously dormant but currently active 
 
-3. Dormant: Previously active but currently not active. 
+3. Dormant: Previously active but currently not active
 
-4. Churned: Customer has closed their account in GXS. 
+4. Churned: Customer has closed their account in GXS
 
 ![Lifecycle](https://drive.google.com/uc?export=download&id=1FEZalIHhhxycJsAHAoszWxu_82FYfIgG)
 
