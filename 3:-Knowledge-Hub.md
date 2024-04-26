@@ -35,10 +35,19 @@ Dormant: Previously active but currently not active.
 
 Churned: Customer has closed their account in GXS. 
 
-
 ![Lifecycle](https://drive.google.com/uc?export=download&id=1FEZalIHhhxycJsAHAoszWxu_82FYfIgG)
 
 ## Customer Personas 
+
+We identified 3 distinct personas to describe the characteristics of individual customers: Saving Savant, Digital Dynamo and Trustee Tribes. Then, these 3 personas are permuted to 7 possible combinations. 
+
+These personas will serve 3 purposes:
+
+1. Identify potential reasons for individual customer churn
+
+2. Identify areas of improvement for better customer satisfaction and engagement
+
+3. Strategise more personalised retention efforts to cater to respective customers’ preferences
 
 <img src="https://drive.google.com/uc?export=download&id=1IkP6UOE4EpjQRAtqJlceap3Lq8n2bm_E" width="400"/> <img src="https://drive.google.com/uc?export=download&id=1dMxLqVjxm7Awh7F7T6nyd66eLWIfRWjr" width="400"/>
 
