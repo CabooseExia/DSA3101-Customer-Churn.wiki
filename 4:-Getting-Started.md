@@ -76,7 +76,7 @@ You've successfully set up your project environment. If you have any questions o
 
 - Data_Synthesis/
   - data/
-  - DataSynthesis.ipynb
+  - README.md
   - NEW_DataSynthesis.ipynb
 - Docker/
   - API/
