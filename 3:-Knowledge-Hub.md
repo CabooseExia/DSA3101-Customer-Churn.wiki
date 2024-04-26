@@ -12,62 +12,8 @@ While the research suggests that Stochastic Gradient Boosting (SGB) is one of th
 Furthermore, we found a science article on various kinds of ensemble learning methods and one of the methods, Stacking, is very applicable in this problem. As such, we adopted this approach and included Logistic Regression and Random Forest to enhance the predictive capabilities of our overall model (Mohammed & Kora, 2023).
 
 # Data Synthesis
-Data used is synthesized and the code used can be found in the Data_Synthesis folder. The synthesized data can be found in the Data_Synthesis > Data > final folder. Here are the finalized Features and their types:
+Data used is synthesized and the code used can be found in the Data_Synthesis folder. The synthesized data can be found in the Data_Synthesis > Data > final folder. For more info, go to /DataSynthesis/README.md. 
 
-| Feature                           | Type          |
-|-----------------------------------|---------------|
-| Gender                            | object        |
-| Age                               | int32         |
-| Tenure                            | int32         |
-| Balance                           | float64       |
-| NumOfProducts                     | int64         |
-| EstimatedSalary                   | int32         |
-| Exited                            | int64         |
-| CustomerId                        | int32         |
-| ChurnDate                         | datetime64[ns]|
-| MonthsInactive                    | float64       |
-| TransactionFreq                   | int32         |
-| TransactionAmt                    | float64       |
-| ServiceSupportFrequency           | int32         |
-| NPS                               | float64       |
-| Education                         | object        |
-| EmploymentStatus                  | object        |
-| MaritalStatus                     | object        |
-| HousingStatus                     | object        |
-| Dependants                        | int32         |
-| MarketingOffersAcceptance         | float64       |
-| PaymentMethod                     | object        |
-| BrandSatisfaction                 | int32         |
-| FeatureSatisfaction               | int32         |
-| SupportSatisfaction               | int32         |
-| FeatureSupportFrequency           | int32         |
-| LoanAmt                           | float64       |
-| IncomeSource                      | object        |
-| Retention                         | float64       |
-| ChangeInBehaviourMkt              | float64       |
-| ChangeInBehaviourCust             | float64       |
-| PrevLifecycle                     | object        |
-| CurrLifecycle                     | object        |
-| Happiness                         | int64         |
-| SocialInfluencer                  | int64         |
-| Savings Savant                    | float64       |
-| Digital Dynamos                   | float64       |
-| Trustee Tribe                     | float64       |
-| N_Savings Savant                  | float64       |
-| N_Digital Dynamos                 | float64       |
-| N_Trustee Tribe                   | float64       |
-| FirstPersona                      | object        |
-| SecondPersona                     | object        |
-| ThirdPersona                      | object        |
-| CombinedPersonas                  | object        |
-| PrevLifecycle_Active              | int32         |
-| PrevLifecycle_Churned             | int32         |
-| PrevLifecycle_Dormant             | int32         |
-| PrevLifecycle_Reactivated         | int32         |
-| CurrLifecycle_Active              | int32         |
-| CurrLifecycle_Churned             | int32         |
-| CurrLifecycle_Dormant             | int32         |
-| CurrLifecycle_Reactivated         | int32         |
 
 
 # Model Training
