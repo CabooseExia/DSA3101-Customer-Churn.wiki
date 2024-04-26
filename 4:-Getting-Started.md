@@ -1,8 +1,44 @@
-# How to run (docker)
+# How to _**run**_ the web application
 
-# How to use (the webpage)
+# How to _**use**_ the web application
+## Navigating the Website
+Our web application is designed with user-friendly navigation to help you effortlessly switch between different views and understand our customer dynamics. Here's how you can navigate through it:
+At the top of the web application, you will notice four tabs:
+
+1. KPI Summary: The default view that you're currently on, providing an at-a-glance look at key churn metrics.
+2. Lifecycle Explorer: Dive deeper into the customer lifecycle and understand the journey from acquisition to churn.
+3. Engagement Analytics: Analyze customer engagement levels across various dimensions and identify patterns.
+4. Demographics Hub: Explore customer demographics to gain insights into who our customers are.
+You can explore these different aspects of our data by clicking on any of these tabs.
+
+![KPI Summary](https://drive.google.com/uc?export=download&id=10Ys5LD6S8PkFELpHdv0DCrkMUzUextZS)
+
+On the top right-hand corner of the web application, there's a sidebar that gives you a glimpse into the personas we've identified within our customer base. Here’s how to get more details:
+
+Click on the sidebar to expand it.
+You’ll find descriptions for each persona.
+These descriptions help you understand the characteristics, preferences, and behaviours of different customer segments.
+Use this information to tailor your strategies for customer retention and acquisition. Happy exploring!
+
+![KPI Summary](https://drive.google.com/uc?export=download&id=1dKrjyeP5UV8JfQA_p7PBkrFPKf3oXTnQ)
+
+## KPI Summary Tab
+
 ![KPI Summary](https://drive.google.com/uc?export=download&id=1xm1KAWwzTpfdIkPICsKiFbMTnQUpe0SF)
 
+Below are the various key performance indicators (KPIs) and data visualizations presented in our KPI Summary Dashboard. The image you see captures a moment in time, detailing customer churn metrics that are pivotal to business success.
+### Historical Churn Rate
+The Historical Churn Rate is the percentage of customers who have stopped using our service over a certain period.
+### Top 3 Persona Segmentation
+This section categorizes our customer base into top 3 personas, providing insights into the characteristics of our most common customers.
+### Projected Churn Rate
+The Projected Churn Rate is an estimation of the expected customer turnover rate based on current data trends.
+### Historical Churn Occurrences Graph
+This graph illustrates the number of churn occurrences over time.
+### Raw Loss Impact Graph
+This graph represents the financial impact of churn on the business, termed as "Raw Loss."
+
+## Lifecycle Explorer Tab
 ![Lifecycle Explorer 1](https://drive.google.com/uc?export=download&id=1hnJ2VzixFotlg-FLdft_S9F0pJps687A)
 
 ![Lifecycle Explorer 2](https://drive.google.com/uc?export=download&id=1lpaQueHtiahyFq2vXW_FWWcf0lZ8cO9h)
