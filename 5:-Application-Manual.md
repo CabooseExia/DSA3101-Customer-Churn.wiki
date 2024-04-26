@@ -1,5 +1,3 @@
-# How to _**run**_ the web application
-
 # How to _**use**_ the web application
 ## Navigating the Website
 Our web application is designed with user-friendly navigation to help you effortlessly switch between different views and understand our customer dynamics. Here's how you can navigate through it:
@@ -39,9 +37,18 @@ This graph illustrates the number of churn occurrences over time.
 This graph represents the financial impact of churn on the business, termed as "Raw Loss."
 
 ## Lifecycle Explorer Tab
+
 ![Lifecycle Explorer 1](https://drive.google.com/uc?export=download&id=1hnJ2VzixFotlg-FLdft_S9F0pJps687A)
 
+### Instructional Prompt
+In the center of the screen, you will see a large, bold instruction: "Select a Persona to get started!" This prompt guides you to begin your exploration by choosing a persona from the dropdown menu.
+
+### Persona Dropdown
+Beneath the tab names, there's a dropdown labeled 'Persona'. This is where you can filter the data by different customer personas. Selecting a persona will customize the data to show the journey specific to that segment.
+
 ![Lifecycle Explorer 2](https://drive.google.com/uc?export=download&id=1lpaQueHtiahyFq2vXW_FWWcf0lZ8cO9h)
+
+After selecting a persona in the Lifecycle Explorer, you will see a set of graphs that illustrate two important aspects of customer data: their lifecycle distribution and churn probability. 
 
 ![Engagement Analytics 1](https://drive.google.com/uc?export=download&id=1JwRZzGYep44BY-FXSiRmoeT_qGq_U8U9)
 
