@@ -1,4 +1,4 @@
-# How to _**use**_ the web application
+# 👩🏽‍💻 How to _**use**_ the web application
 ## Navigating the Website
 Our web application is designed with user-friendly navigation to help you effortlessly switch between different views and understand our customer dynamics. Here's how you can navigate through it:
 At the top of the web application, you will notice four tabs:
