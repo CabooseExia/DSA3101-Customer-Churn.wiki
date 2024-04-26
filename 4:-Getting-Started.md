@@ -50,6 +50,16 @@ Once the project folder is downloaded to your computer, use the cd command in yo
 
 Execute the following command to set up the project environment. This command builds images for the frontend and backend services, and then creates and runs containers for them.
 
+`docker-compose up`
 
+8. **Access the Application**:
+
+After the setup process is complete, you'll see a URL where the app is running. Open a web browser and go to http://127.0.0.1:5000/ to use the frontend web application. 
+
+Alternatively, you can open Docker Desktop to see the containers running. Look for the container mapped to port 5000, and click on it to open the application in your web browser.
+
+9. **Congratulations!** 
+
+You've successfully set up your project environment. If you have any questions or encounter any issues, feel free to ask for help. Happy coding! 🚀
 
 
