@@ -29,3 +29,5 @@ The banking sector employs diverse strategies to tackle customer churn:
 * Customer Feedback and Surveys: Gathering feedback from customers through surveys and feedback mechanisms offers valuable insights into satisfaction levels and reasons for potential churn. Banks leverage this information to address customer concerns and enhance their offerings.
 
 * Predictive Analytics: Some banks leverage predictive analytics and machine learning techniques to forecast customer churn. Analyzing historical data and identifying predictive indicators enable banks to predict which customers are most likely to churn and take proactive measures to retain them.
+
+![Current-Churn](https://drive.google.com/uc?export=download&id=1RNIDgcQ7cqDJDO1ne1gQFCCqePmvSpbm)
