@@ -1,9 +1,25 @@
 # 👨🏻‍💻 Setting up
 
-* Create a GitHub Account:
+1. **Create a GitHub Account**:
 
 If you don't already have a GitHub account, you'll need to create one. GitHub is a platform where developers collaborate on projects, share code, and build amazing things together. Go to [GitHub](https://github.com/) and follow the instructions to sign up for an account.
 
-* Install Git:
+2. **Install Git**:
 
-Git is a version control system that helps you manage and track changes to your code. Download and install Git from the official website if you haven't done so: [Download Git](https://git-scm.com/downloads)
+Git is a version control system that helps you manage and track changes to your code. Download and install Git from the official website if you haven't done so: 
+
+[Download Git](https://git-scm.com/downloads)
+
+During the installation process, you'll be prompted to configure Git. Make sure to enter your name and email address accurately as this information will be associated with your Git commits.
+
+3. **Install Docker Desktop**:
+
+Docker Desktop allows you to build, share, and run containerized applications. Containers are like lightweight virtual machines that package your application and its dependencies, making it easy to deploy and run consistently across different environments.
+
+[Download Docker Desktop for Windows](https://www.docker.com/products/docker-desktop)
+
+[Download Docker Desktop for Mac](https://docs.docker.com/desktop/install/mac-install/)
+
+4. **Fork the Repository**:
+
+Forking creates a copy of a repository in your GitHub account. This allows you to freely experiment with changes without affecting the original project. Navigate to the `DSA3101-Customer-Churn` repository, click on the 'Fork' button in the top-right corner of the page, and select your GitHub username as the destination.
