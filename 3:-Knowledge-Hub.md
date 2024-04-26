@@ -12,9 +12,21 @@ While the research suggests that Stochastic Gradient Boosting (SGB) is one of th
 Furthermore, we found a science article on various kinds of ensemble learning methods and one of the methods, Stacking, is very applicable in this problem. As such, we adopted this approach and included Logistic Regression and Random Forest to enhance the predictive capabilities of our overall model (Mohammed & Kora, 2023).
 
 # Data Synthesis
-Data used is synthesized and the code used can be found in the Data_Synthesis folder. The synthesized data can be found in the Data_Synthesis > Data > final folder. For more info, go to /DataSynthesis/README.md. 
+Data used is synthesized and the code used can be found in the Data_Synthesis folder. The referenced data for synthesis can be found in the Data_Synthesis > Data > final folder. For more info, go to /DataSynthesis/README.md. 
+
+Process for the synthesis workflow is as follows: 
 
 ![Workflow](https://drive.google.com/uc?export=download&id=1RrX_lbQY4X0sVvD5SOuQVBmvfeIZoQbO)
+
+Lifecycle describes the status of the customer at that point in time, reflective of how much or how often they use GXS. Lifecycle consists of 4 different categories: Active, Reactivated, Dormant, Churned. Definitions is as follows:
+
+Active: Previously & Currently active. 
+
+Reactivated: Previously dormant but currently active 
+
+Dormant: Previously active but currently not active. 
+
+Churned: Customer has closed their account in GXS. 
 
 ![Lifecycle](https://drive.google.com/uc?export=download&id=1FEZalIHhhxycJsAHAoszWxu_82FYfIgG)
 
