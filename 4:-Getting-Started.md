@@ -40,25 +40,31 @@ Open a terminal or command prompt on your computer and run the following command
 
 This command downloads the project to your computer.
 
-6. **Navigate to Directory with docker-compose.yml**:
+6. **Start Docker Daemon**:
+
+Open the Docker Desktop application and the Docker Daemon would automatically begin running.
+
+![Daemon](https://drive.google.com/uc?export=download&id=1nNm9Bx4M7QUbBl_Sa3owz6XrNipnZcTR)
+
+7. **Navigate to Directory with docker-compose.yml**:
 
 Once the project folder is downloaded to your computer, use the cd command in your terminal or command prompt to navigate to the directory where the docker-compose.yml file is located. This file contains the configuration for the GXSmartChurn project's Docker setup.
 
 `cd path_to_the_project_repo/DSA3101-Customer-Churn`
 
-7. **Run the Docker Compose File**:
+8. **Run the Docker Compose File**:
 
 Execute the following command to set up the project environment. This command builds images for the frontend and backend services, and then creates and runs containers for them.
 
 `docker-compose up`
 
-8. **Access the Application**:
+9. **Access the Application**:
 
 After the setup process is complete, you'll see a URL where the app is running. Open a web browser and go to http://127.0.0.1:5000/ to use the frontend web application. 
 
 Alternatively, you can open Docker Desktop to see the containers running. Look for the container mapped to port 5000, and click on it to open the application in your web browser.
 
-9. **Congratulations!** 
+10. **Congratulations!** 
 
 You've successfully set up your project environment. If you have any questions or encounter any issues, feel free to ask for help [here](https://www.reddit.com/r/GXSmartChurn/). Happy coding! 🚀
 
