@@ -1,4 +1,4 @@
-# Research
+# 🔬 Research
 As customer churn prediction is a prevalent problem in many businesses, we did a research on some approaches adopted or experimented by other people. 
 
 In particular, we came across this research article which detailed an experiment on various kinds of machine learning models that work well in predicting customer churn. The experiment was done on 4 different models - Logistic Regression, K-Nearest Neighbors, Stochastic gradient booster, and Random Forest. Below is the table for the result of the models' performances (Prabadevi, Shalini, & Kavitha, 2023).
@@ -11,7 +11,7 @@ While the research suggests that Stochastic Gradient Boosting (SGB) is one of th
 
 Furthermore, we found a science article on various kinds of ensemble learning methods and one of the methods, Stacking, is very applicable in this problem. As such, we adopted this approach and included Logistic Regression and Random Forest to enhance the predictive capabilities of our overall model (Mohammed & Kora, 2023).
 
-# Data Synthesis
+# 🪄 Data Synthesis
 
 ## Details on Data Synthesis 
 
@@ -51,7 +51,7 @@ These personas will serve 3 purposes:
 
 <img src="https://drive.google.com/uc?export=download&id=1IkP6UOE4EpjQRAtqJlceap3Lq8n2bm_E" width="400"/> <img src="https://drive.google.com/uc?export=download&id=1dMxLqVjxm7Awh7F7T6nyd66eLWIfRWjr" width="400"/>
 
-# Model Training
+# 🏋🏽 Model Training
 Given the multi-class nature of the classification task, four distinct classifications are considered: Active, Reactivated, Dormant, and Churned. To address this, individual models are trained for each class within the ensemble, resulting in a total of four models per algorithm.
 
 ## 1. Oversampling
@@ -62,7 +62,7 @@ For each algorithm, four models are trained and tuned with the training data, fo
 
 
 
-# Model Prediction
+# 🔮 Model Prediction
 
 ![Active](https://drive.google.com/uc?export=download&id=1Nb87o8eWBkNAdfktKZ4crjKa-Fv083ky)
 
@@ -77,5 +77,5 @@ For each algorithm, four models are trained and tuned with the training data, fo
 **Final Prediction:** The culmination of the predictive process involves selecting the class with the highest average probability as the final prediction. By identifying the class with the greatest likelihood, the model effectively predicts the customer's churn status.
 The utilization of an ensemble approach, coupled with the aggregation of probabilities across multiple models, enhances the robustness and reliability of the predictions. This methodology enables a comprehensive analysis of customer churn behavior, empowering businesses to proactively address potential churn risks and implement targeted retention strategies.
 
-# Model Performance
+# 🎭 Model Performance
 ![Model performance](https://drive.google.com/uc?export=download&id=1wABG6re-CVm42EmjM0Jarsf6v3xCt48C)
