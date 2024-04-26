@@ -40,12 +40,16 @@ Open a terminal or command prompt on your computer and run the following command
 
 This command downloads the project to your computer.
 
-6. Navigate to Directory with docker-compose.yml:
+6. **Navigate to Directory with docker-compose.yml**:
 
 Once the project folder is downloaded to your computer, use the cd command in your terminal or command prompt to navigate to the directory where the docker-compose.yml file is located. This file contains the configuration for the GXSmartChurn project's Docker setup.
 
 `cd path_to_the_project_repo/DSA3101-Customer-Churn`
 
-7. 
+7. **Run the Docker Compose File**:
+
+Execute the following command to set up the project environment. This command builds images for the frontend and backend services, and then creates and runs containers for them.
+
+
 
 
