@@ -6,6 +6,8 @@ We highly value any feedback and contribution from our users, if you have any su
 
 # Current Limitations
 
+![Limitation](https://drive.google.com/uc?export=download&id=1xkab18D1UThdCcspGbeCr-uVXUpRYX3B)
+
 In our pursuit of providing the most effective customer churn analysis tool, we have identified several areas where our current dashboard can be improved:
 
 1. Model Accuracy 
