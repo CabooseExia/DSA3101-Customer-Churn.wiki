@@ -1,6 +1,6 @@
 # Welcome to the GXSmartChurn Wiki!
 
-<img src="https://drive.google.com/uc?export=download&id=1sjTWYzo9ks6135mF1XxpbL5qPUWxPIvo" width="1000" height="250">
+<img src="https://drive.google.com/uc?export=download&id=1sjTWYzo9ks6135mF1XxpbL5qPUWxPIvo" width="1000" height="200">
 
 🚀 Introduction
 
