@@ -3,7 +3,6 @@ The main focus of this page is to state current limitations of our solution, as 
 
 We highly value any feedback and contribution from our users, if you have any suggestions, feel free to share your ideas under our "Collaboration" page!
 
-***
 
 # Current Limitations
 
@@ -45,7 +44,6 @@ The points listed below states possible improvements that can be made to our sol
 * Security Measures: Enhancing data security protocols to protect sensitive information.
 * Cloud Integration: Facilitating seamless cloud integration for better data management and scalability.
 
-***
 
 # Call for Contributions
 We are always looking for talented individuals to help us improve the customer churn dashboard. Here are several ways you can contribute:
