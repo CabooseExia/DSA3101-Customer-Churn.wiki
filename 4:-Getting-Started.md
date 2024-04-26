@@ -36,7 +36,7 @@ Forking creates a copy of a repository in your GitHub account. This allows you t
 
 Open a terminal or command prompt on your computer and run the following command, replacing YOUR_GITHUB_USERNAME with your actual GitHub username:
 
-`git clone https://github.com/YOUR_GITHUB_USERNAME/DSA3101-Customer-Churn.git`
+`git clone git@github.com:YOUR_GITHUB_USERNAME/DSA3101-Customer-Churn.git`
 
 This command downloads the project to your computer.
 
