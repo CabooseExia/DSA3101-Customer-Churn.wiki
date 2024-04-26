@@ -1,7 +1,7 @@
-# Project Overview
+# 🔎 Project Overview
 The project aims to develop predictive models capable of accurately identifying customers who are likely to discontinue their use of the bank's products and services. These models will analyze a wide range of customer-related data points, including transaction history, account activity levels, frequency and types of interactions with the bank, and overall engagement metrics. By examining these data points, the models will uncover patterns and indicators that suggest a customer is at risk of churning.
 
-# Project Objectives & Significance 
+# 🌟 Project Objectives & Significance 
 
 1. Proactive Customer Retention: The primary objective is to proactively identify at-risk customers early on, allowing the bank to engage with them promptly to address any concerns and enhance satisfaction levels, ultimately reducing churn rates.
 
