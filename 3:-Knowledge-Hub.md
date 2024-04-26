@@ -81,3 +81,14 @@ For each algorithm, four models are trained and tuned with the training data, fo
 
 
 # Model Prediction
+
+**Probability Estimation:** Each trained model generates probabilities associated with the likelihood of a customer belonging to a particular class. These probabilities are calculated based on the input features and the learned parameters of the model.
+
+**Combination of Probabilities:** The probabilities obtained from the individual models are aggregated to derive a comprehensive assessment. This aggregation involves computing the average probability for each class across the ensemble of models. Consequently, four average probabilities emerge: the average probability of being Active, Reactivated, Dormant, and Churned.
+
+**Truncation of probabilities for impossible transitions:** From table 1, there are some transitions that are not possible to happen. To account for these cases, we ensure that the probabilities of such transitions are zero.
+
+**Normalization of probabilities:** An important rule in probability is that for each lifecycle classification, the probabilities of it transiting to every other possible classification must add up to 1. As such, we did a normalization of the probabilities to ensure that the rule of probability is adhered.
+
+**Final Prediction:** The culmination of the predictive process involves selecting the class with the highest average probability as the final prediction. By identifying the class with the greatest likelihood, the model effectively predicts the customer's churn status.
+The utilization of an ensemble approach, coupled with the aggregation of probabilities across multiple models, enhances the robustness and reliability of the predictions. This methodology enables a comprehensive analysis of customer churn behavior, empowering businesses to proactively address potential churn risks and implement targeted retention strategies.
