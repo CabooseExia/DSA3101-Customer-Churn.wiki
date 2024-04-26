@@ -44,3 +44,4 @@ The points listed below states possible improvements that can be made to our sol
 
 # Call for Contributions
 We are always looking for talented individuals to help us improve the customer churn dashboard. Here are several ways you can contribute:
+1. Our [Subreddit!](https://www.reddit.com/r/GXSmartChurn/)
