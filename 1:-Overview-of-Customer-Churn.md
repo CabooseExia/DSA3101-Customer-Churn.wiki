@@ -30,4 +30,4 @@ The banking sector employs diverse strategies to tackle customer churn:
 
 * Predictive Analytics: Some banks leverage predictive analytics and machine learning techniques to forecast customer churn. Analyzing historical data and identifying predictive indicators enable banks to predict which customers are most likely to churn and take proactive measures to retain them.
 
-<img src="https://drive.google.com/uc?export=download&id=1RNIDgcQ7cqDJDO1ne1gQFCCqePmvSpbm" width="2000" height="400">
+<img src="https://drive.google.com/uc?export=download&id=1RNIDgcQ7cqDJDO1ne1gQFCCqePmvSpbm" width="2000" height="300">
