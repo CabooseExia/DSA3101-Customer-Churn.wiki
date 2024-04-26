@@ -13,4 +13,4 @@ The project aims to develop predictive models capable of accurately identifying 
 
 ![Survey](https://drive.google.com/uc?export=download&id=1saqp6ZxkppR2iSDwAOTopmCH5AdlVsBd)
 
-The project's significance lies in its potential to revolutionize the bank's approach to customer retention by leveraging advanced AI-driven predictive modeling techniques. These models will not only predict churn but also provide valuable insights into the factors driving customer attrition, enabling the bank to implement targeted retention efforts and ultimately improve customer satisfaction and loyalty.
+The project's significance lies in its potential to revolutionize the bank's approach to customer retention by leveraging predictive modeling techniques. These models will not only predict churn but also provide valuable insights into the factors driving customer attrition, enabling the bank to implement targeted retention efforts and ultimately improve customer satisfaction and loyalty.
