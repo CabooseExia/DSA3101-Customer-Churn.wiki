@@ -34,12 +34,18 @@ Forking creates a copy of a repository in your GitHub account. This allows you t
 
 5. **Clone Your Forked Repository**:
 
-Open a terminal or command prompt on your computer and run the following command, replacing YOUR_GITHUB_USERNAME with your actual GitHub username and your-project-repository with the name of the repository you forked:
+Open a terminal or command prompt on your computer and run the following command, replacing YOUR_GITHUB_USERNAME with your actual GitHub username:
 
-`git clone https://github.com/YOUR_GITHUB_USERNAME/your-project-repository.git`
+`git clone https://github.com/YOUR_GITHUB_USERNAME/DSA3101-Customer-Churn.git`
 
 This command downloads the project to your computer.
 
 6. Navigate to Directory with docker-compose.yml:
 
-Once the project folder is now in your computer, use the cd command to navigate to the directory where the docker-compose.yml file is located. This file contains the configuration for your project's Docker setup.
+Once the project folder is downloaded to your computer, use the cd command in your terminal or command prompt to navigate to the directory where the docker-compose.yml file is located. This file contains the configuration for the GXSmartChurn project's Docker setup.
+
+'cd path_to_the_project_repo/DSA3101-Customer-Churn'
+
+7. 
+
+
