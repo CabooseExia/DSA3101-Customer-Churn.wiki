@@ -16,6 +16,8 @@ Predicting customer churn holds significant importance for banks due to various 
 
 * Data-Driven Decision Making: Predictive analytics provides valuable insights into customer behavior and preferences. Understanding the factors influencing churn enables banks to make data-driven decisions, optimize offerings, enhance customer engagement, and improve overall business performance.
 
+![Importance-Churn](https://drive.google.com/uc?export=download&id=1q1vpsw0lOPKXA_fxM9D2oUBirGIyQez-)
+
 # 🧈 Current Approaches in Dealing with Customer Churn in the Banking Industry
 
 The banking sector employs diverse strategies to tackle customer churn:
