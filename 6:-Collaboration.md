@@ -62,4 +62,4 @@ _**How can stakeholders use the GXSmartChurn platform?**_
 
 Stakeholders can use the platform to view various analytics on customer churn, including predictions, lifecycle stages, and persona-based engagement strategies, which help in making informed data-driven decisions to enhance customer retention.
 
-📖 Any FAQs can also be found in this [subreddit](https://www.reddit.com/r/GXSmartChurn/).
+### 📖 Any FAQs can also be found in this [subreddit](https://www.reddit.com/r/GXSmartChurn/).
