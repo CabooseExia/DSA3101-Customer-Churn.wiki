@@ -31,3 +31,15 @@ Docker Desktop allows you to build, share, and run containerized applications. C
 Forking creates a copy of a repository in your GitHub account. This allows you to freely experiment with changes without affecting the original project. Navigate to the `DSA3101-Customer-Churn` repository, click on the 'Fork' button in the top-right corner of the page, and select your GitHub username as the destination.
 
 ![Forking](https://drive.google.com/uc?export=download&id=1wBRW2oX6Gcj7RQvR6Dfwy08PENOdTg67)
+
+5. **Clone Your Forked Repository**:
+
+Open a terminal or command prompt on your computer and run the following command, replacing YOUR_GITHUB_USERNAME with your actual GitHub username and your-project-repository with the name of the repository you forked:
+
+`git clone https://github.com/YOUR_GITHUB_USERNAME/your-project-repository.git`
+
+This command downloads the project to your computer.
+
+6. Navigate to Directory with docker-compose.yml:
+
+Once the project folder is now in your computer, use the cd command to navigate to the directory where the docker-compose.yml file is located. This file contains the configuration for your project's Docker setup.
