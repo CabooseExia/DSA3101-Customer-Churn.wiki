@@ -12,8 +12,60 @@ Furthermore, we found a science article on various kinds of ensemble learning me
 Given the multi-class nature of the classification task, four distinct classifications are considered: Active, Reactivated, Dormant, and Churned. To address this, individual models are trained for each class within the ensemble, resulting in a total of four models per algorithm.
 
 # Data Synthesis
-Data used is synthesized and the code used can be found in the DataSynthesis folder. The synthesized data will be created in the DataSynthesis > Data > final folder.
+Data used is synthesized and the code used can be found in the DataSynthesis folder. The synthesized data can be found in the DataSynthesis > Data > final folder. Here are the finalized Features and their types:
 
+Gender                               object
+Age                                   int32
+Tenure                                int32
+Balance                             float64
+NumOfProducts                         int64
+EstimatedSalary                       int32
+Exited                                int64
+CustomerId                            int32
+ChurnDate                    datetime64[ns]
+MonthsInactive                      float64
+TransactionFreq                       int32
+TransactionAmt                      float64
+ServiceSupportFrequency               int32
+NPS                                 float64
+Education                            object
+EmploymentStatus                     object
+MaritalStatus                        object
+HousingStatus                        object
+Dependants                            int32
+MarketingOffersAcceptance           float64
+PaymentMethod                        object
+BrandSatisfaction                     int32
+FeatureSatisfaction                   int32
+SupportSatisfaction                   int32
+FeatureSupportFrequency               int32
+LoanAmt                             float64
+IncomeSource                         object
+Retention                           float64
+ChangeInBehaviourMkt                float64
+ChangeInBehaviourCust               float64
+PrevLifecycle                        object
+CurrLifecycle                        object
+Happiness                             int64
+SocialInfluencer                      int64
+Savings Savant                      float64
+Digital Dynamos                     float64
+Trustee Tribe                       float64
+N_Savings Savant                    float64
+N_Digital Dynamos                   float64
+N_Trustee Tribe                     float64
+FirstPersona                         object
+SecondPersona                        object
+ThirdPersona                         object
+CombinedPersonas                     object
+PrevLifecycle_Active                  int32
+PrevLifecycle_Churned                 int32
+PrevLifecycle_Dormant                 int32
+PrevLifecycle_Reactivated             int32
+CurrLifecycle_Active                  int32
+CurrLifecycle_Churned                 int32
+CurrLifecycle_Dormant                 int32
+CurrLifecycle_Reactivated             int32
 
 
 # Model Training
