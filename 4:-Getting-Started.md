@@ -74,3 +74,88 @@ You've successfully set up your project environment. If you have any questions o
 
 # 🏖️ Git Repository (Structure)
 
+Data_Synthesis/
+
+> data/
+
+> DataSynthesis.ipynb
+
+> NEW_DataSynthesis.ipynb
+
+Docker/
+
+> API/
+
+> > BackendOutput.ipynb
+
+> > BackendOutput.py
+
+> > Dockerfile
+
+> > Predicted_Data.csv
+
+> > Report_Dict.json
+
+> > requirements.txt
+
+> Frontend/
+
+> > static/
+
+> > > DH.css
+
+> > > DH_1.js
+
+> > > DH_2.js
+
+> > > EA.css
+
+> > > EA.js
+
+> > > GXSChurn.png
+
+> > > KPI.css
+
+> > > KPI.js
+
+> > > LE.css
+
+> > > LE.js
+
+> > templates/
+
+> > > DH_1.html
+
+> > > DH_2.html
+
+> > > EA_1.html
+
+> > > EA_2.html
+
+> > > KPI.html
+
+> > > LE.html
+
+> > .gitattributes
+
+> > .gitignore
+
+> > Dockerfile
+
+> > Predicted_Data.csv
+
+> > README.md
+
+> > Report_Dict.json
+
+> > app.py
+
+> > docker-compose.yaml
+
+> > requirements.txt
+
+> Models/
+
+README.md
+
+Docker-compose.yaml
