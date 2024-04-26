@@ -12,7 +12,7 @@ While the research suggests that Stochastic Gradient Boosting (SGB) is one of th
 Furthermore, we found a science article on various kinds of ensemble learning methods and one of the methods, Stacking, is very applicable in this problem. As such, we adopted this approach and included Logistic Regression and Random Forest to enhance the predictive capabilities of our overall model (Mohammed & Kora, 2023).
 
 # Data Synthesis
-Data used is synthesized and the code used can be found in the DataSynthesis folder. The synthesized data can be found in the DataSynthesis > Data > final folder. Here are the finalized Features and their types:
+Data used is synthesized and the code used can be found in the Data_Synthesis folder. The synthesized data can be found in the Data_Synthesis > Data > final folder. Here are the finalized Features and their types:
 
 | Feature                           | Type          |
 |-----------------------------------|---------------|
@@ -72,7 +72,6 @@ Data used is synthesized and the code used can be found in the DataSynthesis fol
 
 # Model Training
 Given the multi-class nature of the classification task, four distinct classifications are considered: Active, Reactivated, Dormant, and Churned. To address this, individual models are trained for each class within the ensemble, resulting in a total of four models per algorithm.
-(insert graph
 
 ## 1. Oversampling
 The dataset is imbalanced across all four models due to the data's characteristics. Thus, to address bias and overfitting concerns, we counter this imbalance by employing oversampling before model training. We utilise SMOTE for this purpose, as it is recognized for its ability to maintain information integrity and effectively handle complex data that may not be adequately represented through simple duplication.
