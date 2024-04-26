@@ -1,10 +1,10 @@
-# Purpose of this Page
+# 🧭 Purpose of this Page
 The main focus of this page is to state current limitations of our solution, as well as future improvements that could be implemented to enhance future iterations. 
 
 We highly value any feedback and contribution from our users, if you have any suggestions, feel free to share your ideas under our [Collaboration](https://github.com/CabooseExia/DSA3101-Customer-Churn/wiki/6:-Collaboration) page!
 
 
-# Current Limitations
+# 💡 Current Limitations
 
 <img src="https://drive.google.com/uc?export=download&id=1xkab18D1UThdCcspGbeCr-uVXUpRYX3B" width="2000" height="500">
 
@@ -24,7 +24,7 @@ As the dataset grows, our current infrastructure has shown signs of strain, part
 * Limited Customization:
 The current version of the dashboard offers limited customization options for users, which can hinder the user experience for those needing more tailored analytical tools.
 
-# Proposed Enhancements
+# 🛠️ Proposed Enhancements
 
 ![Improvements](https://drive.google.com/uc?export=download&id=1pS4PNS4RzNQSoNrlRy5v4V2S_r_FnK_r)
 
@@ -58,7 +58,7 @@ Enhancing the model's predictive accuracy by integrating more diverse datasets.
 * Integration Testing: Regularly perform security assessments and penetration testing to identify and mitigate vulnerabilities, protecting user data and system integrity.
 
 
-# Call for Contributions
+# 🛎️ Call for Contributions
 ![Contributions](https://drive.google.com/uc?export=download&id=1bf3LHYEQDA5tOTFK6HZtHGiXqrXooG4-)
 
 We are always looking for talented individuals to help us improve the customer churn dashboard. Here are several ways you can contribute:
