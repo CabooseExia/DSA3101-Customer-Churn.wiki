@@ -14,11 +14,11 @@ Furthermore, we found a science article on various kinds of ensemble learning me
 # Data Synthesis
 Data used is synthesized and the code used can be found in the Data_Synthesis folder. The synthesized data can be found in the Data_Synthesis > Data > final folder. For more info, go to /DataSynthesis/README.md. 
 
+![Workflow](https://drive.google.com/uc?export=download&id=1RrX_lbQY4X0sVvD5SOuQVBmvfeIZoQbO)
+
 ![DS1](https://drive.google.com/uc?export=download&id=1IkP6UOE4EpjQRAtqJlceap3Lq8n2bm_E)
 
 ![DS2](https://drive.google.com/uc?export=download&id=1FEZalIHhhxycJsAHAoszWxu_82FYfIgG)
-
-![DS3](https://drive.google.com/uc?export=download&id=1RrX_lbQY4X0sVvD5SOuQVBmvfeIZoQbO)
 
 ![DS4](https://drive.google.com/uc?export=download&id=1dMxLqVjxm7Awh7F7T6nyd66eLWIfRWjr)
 
