@@ -12,6 +12,7 @@ Furthermore, we found a science article on various kinds of ensemble learning me
 Given the multi-class nature of the classification task, four distinct classifications are considered: Active, Reactivated, Dormant, and Churned. To address this, individual models are trained for each class within the ensemble, resulting in a total of four models per algorithm.
 
 # Data Synthesis
+Data used is synthesized and the code used can be found in the DataSynthesis folder. The synthesized data will be created in the DataSynthesis > Data > final folder.
 
 
 
