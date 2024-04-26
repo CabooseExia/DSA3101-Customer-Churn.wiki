@@ -23,7 +23,7 @@ Process for the synthesis workflow is as follows:
 
 ![Workflow](https://drive.google.com/uc?export=download&id=1RrX_lbQY4X0sVvD5SOuQVBmvfeIZoQbO)
 
-## Life cycles 
+## Lifecycles 
 
 Lifecycle describes the status of the customer at that point in time, reflective of how much or how often they use GXS. Lifecycle consists of 4 different categories: Active, Reactivated, Dormant, Churned. Definitions is as follows:
 
