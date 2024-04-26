@@ -63,3 +63,5 @@ Upon applying filter in the 'Engagement Analytics', it presents an array of pane
 ![Demographics Hub 2](https://drive.google.com/uc?export=download&id=1-stRoDQFGPubPY5BdRS3r3vYQg6mFccu)
 
 Upon applying filters in the Demographics Hub, you'll be presented with a dynamic results page that offers a snapshot of vital customer metrics and demographic distributions. This at-a-glance overview includes panels that display key statistics such as total customer count, average tenure, and brand satisfaction scores, alongside graphical representations that break down the population by age, gender, and product engagement. Whether you’re evaluating marketing effectiveness or assessing customer diversity, these visual summaries are geared to help you understand and leverage customer data to inform business strategies.
+
+If you have any further questions or encounter any issues, feel free to ask for help [here](https://www.reddit.com/r/GXSmartChurn/). Happy exploring! 🚀
