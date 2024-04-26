@@ -1,5 +1,5 @@
 # 👩🏽‍💻 How to _**use**_ the web application
-## Navigating the Website
+## 🧭 Navigating the Website
 Our web application is designed with user-friendly navigation to help you effortlessly switch between different views and understand our customer dynamics. Here's how you can navigate through it:
 At the top of the web application, you will notice four tabs:
 
@@ -20,7 +20,7 @@ Use this information to tailor your strategies for customer retention and acquis
 
 ![KPI Summary](https://drive.google.com/uc?export=download&id=1dKrjyeP5UV8JfQA_p7PBkrFPKf3oXTnQ)
 
-## KPI Summary Tab
+## 📊 KPI Summary Tab
 
 ![KPI Summary](https://drive.google.com/uc?export=download&id=1xm1KAWwzTpfdIkPICsKiFbMTnQUpe0SF)
 
@@ -31,7 +31,7 @@ Below are the various key performance indicators (KPIs) and data visualizations 
 *  Historical Churn Occurrences Graph: It illustrates the number of churn occurrences over time.
 *  Raw Loss Impact Graph: It represents the financial impact of churn on the business, termed as "Raw Loss."
 
-## Lifecycle Explorer Tab
+## 🧬 Lifecycle Explorer Tab
 
 ![Lifecycle Explorer 1](https://drive.google.com/uc?export=download&id=1hnJ2VzixFotlg-FLdft_S9F0pJps687A)
 
@@ -43,7 +43,7 @@ Below are the various key performance indicators (KPIs) and data visualizations 
 
 * After selecting a persona in the Lifecycle Explorer, you will see a set of graphs that illustrate two important aspects of customer data: their lifecycle distribution and churn probability. 
 
-## Engagement Analytics Tab
+## 🗝️ Engagement Analytics Tab
 
 ![Engagement Analytics 1](https://drive.google.com/uc?export=download&id=1JwRZzGYep44BY-FXSiRmoeT_qGq_U8U9)
 
@@ -57,7 +57,7 @@ Below are the various key performance indicators (KPIs) and data visualizations 
 
 Upon applying filter in the 'Engagement Analytics', it presents an array of panels that intuitively showcase the key metrics and distributions within your customer base. The top three panels offer a high-level view of the most prominent customer personas, NPS score, and overall happiness — critical indicators for shaping your business strategies. Below, a series of visual representations provide insights into customer engagement, highlighting the distribution of NPS scores and customer happiness, as well as the interplay between loyalty metrics and churn probability. 
 
-## Demographics Hub Tab
+## 📇 Demographics Hub Tab
 
 ![Demographics Hub 1](https://drive.google.com/uc?export=download&id=1dGtS3jejJ0iKAPOcoc_VZDA_1DYbi0OT)
 
