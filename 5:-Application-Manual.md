@@ -50,9 +50,31 @@ Beneath the tab names, there's a dropdown labeled 'Persona'. This is where you c
 
 After selecting a persona in the Lifecycle Explorer, you will see a set of graphs that illustrate two important aspects of customer data: their lifecycle distribution and churn probability. 
 
+## Engagement Analytics Tab
+
 ![Engagement Analytics 1](https://drive.google.com/uc?export=download&id=1JwRZzGYep44BY-FXSiRmoeT_qGq_U8U9)
 
+### Using Demographic Filters
+The first section you'll see under this tab is "Demographic Filters." These filters allow you to segment the data based on various demographic characteristics of the customer base.
+
+### Beyond Demographic Filters
+Below the demographic filters section, you will find additional filters:
+
+1. Behavioral/Financial Filters: Refine your user data by various behavioral and financial filters we have implemented.
+2. Advanced Filters: We have provided several advanced filters to dive deep into your selected customer base.
+
 ![Engagement Analytics 2](https://drive.google.com/uc?export=download&id=1wrvK9x7qBDLgcq6vPwf3jyBREJoVyYrp)
+
+### Top 3 Panels
+1. Most Prominent Persona(s). It helps you to understand which persona is most represented so that you can guide targeted marketing strategies and product development.
+2. Average NPS score. It is an indicator of customer satisfaction and loyalty based on their likelihood to recommend your product or service. An NPS score can range from 0-10, with scores above 5 generally indicating positive customer loyalty.
+3. Happiness Index. Use this index to get a quick sense of customer satisfaction. Happiness Index can range from 0-1, with scores above 0.5 generally indicating overall customer happiness.
+
+### Bottom 4 Panels
+1. Customer Counts and Likelihood of Churn by Persona. This visual combines a bar and line graph. The bars represent the customer count for each persona, and the line indicates the churn likelihood.
+2. Customer NPS Scores Distribution. A histogram showing the distribution of customer NPS scores.
+3. Distribution of Customer Happiness. A pie chart showing the distribution of customer happiness.
+4. Density of NPS vs. Churn Likelihood. A heat map showing how many customers fall in each NPS and Churn Likelihood range.
 
 ![Demographics Hub 1](https://drive.google.com/uc?export=download&id=1dGtS3jejJ0iKAPOcoc_VZDA_1DYbi0OT)
 
