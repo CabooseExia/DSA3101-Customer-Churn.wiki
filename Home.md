@@ -3,3 +3,5 @@
 ![GXSmartChurn Logo](https://drive.google.com/uc?export=download&id=1sjTWYzo9ks6135mF1XxpbL5qPUWxPIvo)
 
 Explore the different pages of the Wiki to learn more about our project!
+
+<img src="https://drive.google.com/uc?export=download&id=1sjTWYzo9ks6135mF1XxpbL5qPUWxPIvo" width="150" height="280">
