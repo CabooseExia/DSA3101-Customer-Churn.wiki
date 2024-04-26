@@ -16,7 +16,7 @@ On the top right-hand corner of the web application, there's a sidebar that give
 Click on the sidebar to expand it.
 You’ll find descriptions for each persona.
 These descriptions help you understand the characteristics, preferences, and behaviours of different customer segments.
-Use this information to tailor your strategies for customer retention and acquisition. Happy exploring!
+Use this information to tailor your strategies for customer retention and acquisition.
 
 ![KPI Summary](https://drive.google.com/uc?export=download&id=1dKrjyeP5UV8JfQA_p7PBkrFPKf3oXTnQ)
 
@@ -24,12 +24,7 @@ Use this information to tailor your strategies for customer retention and acquis
 
 ![KPI Summary](https://drive.google.com/uc?export=download&id=1xm1KAWwzTpfdIkPICsKiFbMTnQUpe0SF)
 
-Below are the various key performance indicators (KPIs) and data visualizations presented in our KPI Summary Dashboard. The image you see captures a moment in time, detailing customer churn metrics that are pivotal to business success.
-*  Historical Churn Rate: The percentage of customers who have stopped using our service over a certain period.
-*  Top 3 Persona Segmentation: It categorizes our customer base into top 3 personas, providing insights into the characteristics of our most common customers.
-* Projected Churn Rate: An estimation of the expected customer turnover rate based on current data trends.
-*  Historical Churn Occurrences Graph: It illustrates the number of churn occurrences over time.
-*  Raw Loss Impact Graph: It represents the financial impact of churn on the business, termed as "Raw Loss."
+Our 'KPI Summary' dashboard offers a strategic snapshot of customer retention metrics and segmentation. You'll find an aggregate churn rate that reflects past trends, alongside a forward-looking projection to anticipate future dynamics. Key personas are outlined, highlighting the distinct segments that characterize our user base. Visual trends and financial impacts of churn are presented graphically, delivering a historical perspective on customer retention and its economic implications. These elements combine to provide a clear, concise picture of our customer lifecycle and business health.
 
 ## 🧬 Lifecycle Explorer Tab
 
