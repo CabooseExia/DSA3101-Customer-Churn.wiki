@@ -3,13 +3,14 @@ The main focus of this page is to state current limitations of our solution, as 
 
 We highly value any feedback and contribution from our users, if you have any suggestions, feel free to share your ideas under our "Collaboration" page!
 
+***
+
 # Current Limitations
 
 In our pursuit of providing the most effective customer churn analysis tool, we have identified several areas where our current dashboard can be improved:
 
 1. Model Accuracy 
 
-***
 While our models provide a good baseline, their predictive accuracy can vary significantly with underrepresented demographic groups in the training data. This could lead to biased predictions and misinformed decisions.
 
 2. Data Coverage
@@ -44,7 +45,8 @@ The points listed below states possible improvements that can be made to our sol
 * Security Measures: Enhancing data security protocols to protect sensitive information.
 * Cloud Integration: Facilitating seamless cloud integration for better data management and scalability.
 
+***
+
 # Call for Contributions
 We are always looking for talented individuals to help us improve the customer churn dashboard. Here are several ways you can contribute:
 1. Our [Subreddit!](https://www.reddit.com/r/GXSmartChurn/)
-***
