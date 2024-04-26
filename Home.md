@@ -2,7 +2,7 @@
 
 <img src="https://drive.google.com/uc?export=download&id=1sjTWYzo9ks6135mF1XxpbL5qPUWxPIvo" width="1000" height="200">
 
-🚀 Introduction
+# 🚀 Introduction
 
 Welcome to the GXSmartChurn project wiki! Here, you'll find comprehensive documentation, resources, and insights into our innovative platform designed to revolutionise customer retention strategies in the banking industry. GXSmartChurn leverages predictive models to identify and address customer churn, empowering banks to proactively engage with at-risk customers and optimise retention efforts.
 
