@@ -60,6 +60,6 @@ Alternatively, you can open Docker Desktop to see the containers running. Look f
 
 9. **Congratulations!** 
 
-You've successfully set up your project environment. If you have any questions or encounter any issues, feel free to ask for help. Happy coding! 🚀
+You've successfully set up your project environment. If you have any questions or encounter any issues, feel free to ask for help [here](https://www.reddit.com/r/GXSmartChurn/). Happy coding! 🚀
 
 
