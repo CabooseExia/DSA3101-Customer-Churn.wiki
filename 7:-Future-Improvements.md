@@ -59,6 +59,7 @@ Enhancing the model's predictive accuracy by integrating more diverse datasets.
 
 
 # 🛎️ Call for Contributions
-![Contributions](https://drive.google.com/uc?export=download&id=1bf3LHYEQDA5tOTFK6HZtHGiXqrXooG4-)
+
+<img src="https://drive.google.com/uc?export=download&id=1bf3LHYEQDA5tOTFK6HZtHGiXqrXooG4-" width="1000" height="600">
 
 We are always looking for talented individuals to help us improve the customer churn dashboard. You can contribute [here](https://www.reddit.com/r/GXSmartChurn/)!
