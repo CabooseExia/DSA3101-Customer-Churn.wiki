@@ -66,6 +66,13 @@ Below are the various key performance indicators (KPIs) and data visualizations 
   3. **Distribution of Customer Happiness.** A pie chart showing the distribution of customer happiness.
   4. **Density of NPS vs. Churn Likelihood.** A heat map showing how many customers fall in each NPS and Churn Likelihood range.
 
+## Demographics Hub Tab
+
 ![Demographics Hub 1](https://drive.google.com/uc?export=download&id=1dGtS3jejJ0iKAPOcoc_VZDA_1DYbi0OT)
+
+* Customer Persona Type: Here you can select the customer persona you want to focus on.
+* Customer Happiness: This filter lets you select whether your selected customer base is happy/unhappy.
+* Customer Influence: This filter lets you select whether your selected customer base is an influencer/non-influencer.
+* Analyze Button: Once you've set your desired filters, click the blue 'Analyze!' button to execute the query. The selected data will provide you with the insights necessary to make informed decisions regarding marketing strategies, product improvements, or customer service enhancements.
 
 ![Demographics Hub 2](https://drive.google.com/uc?export=download&id=1-stRoDQFGPubPY5BdRS3r3vYQg6mFccu)
