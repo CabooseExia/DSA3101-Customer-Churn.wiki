@@ -24,6 +24,8 @@ Docker Desktop allows you to build, share, and run containerized applications. C
 
 [Download Docker Desktop for Mac](https://docs.docker.com/desktop/install/mac-install/)
 
+![DockerD](https://drive.google.com/uc?export=download&id=1Pue9pqMj8pyX9r4DyBBdSwjEnq9oHiKY)
+
 4. **Fork the Repository**:
 
 Forking creates a copy of a repository in your GitHub account. This allows you to freely experiment with changes without affecting the original project. Navigate to the `DSA3101-Customer-Churn` repository, click on the 'Fork' button in the top-right corner of the page, and select your GitHub username as the destination.
