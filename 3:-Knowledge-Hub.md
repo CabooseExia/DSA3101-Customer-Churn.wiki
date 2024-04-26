@@ -89,7 +89,7 @@ For each algorithm, four models are trained and tuned with the training data, fo
 
 **Combination of Probabilities:** The probabilities obtained from the individual models are aggregated to derive a comprehensive assessment. This aggregation involves computing the average probability for each class across the ensemble of models. Consequently, four average probabilities emerge: the average probability of being Active, Reactivated, Dormant, and Churned.
 
-**Truncation of probabilities for impossible transitions:** From table 1, there are some transitions that are not possible to happen. To account for these cases, we ensure that the probabilities of such transitions are zero.
+**Truncation of probabilities for impossible transitions:** There are some transitions that are not possible to happen. To account for these cases, we ensure that the probabilities of such transitions are zero.
 
 **Normalization of probabilities:** An important rule in probability is that for each lifecycle classification, the probabilities of it transiting to every other possible classification must add up to 1. As such, we did a normalization of the probabilities to ensure that the rule of probability is adhered.
 
