@@ -58,7 +58,7 @@ Given the multi-class nature of the classification task, four distinct classific
 The dataset is imbalanced across all four models due to the data's characteristics. Thus, to address bias and overfitting concerns, we counter this imbalance by employing oversampling before model training. We utilise SMOTE for this purpose, as it is recognized for its ability to maintain information integrity and effectively handle complex data that may not be adequately represented through simple duplication.
 
 ## Hyperparameter Tuning
-For each algorithm, four models are trained and tuned with the training data, focusing on predicting the probability of a customer belonging to a specific class—Active, Reactivated, Dormant, or Churned. This training process leverages demographic and historical transaction data encompassing various customer attributes and behaviours.
+For each algorithm, four models are tuned with RandomsearchCV using the training data, and focusing on predicting the probability of a customer belonging to a specific class—Active, Reactivated, Dormant, or Churned. This training process leverages demographic and historical transaction data encompassing various customer attributes and behaviours.
 
 
 
