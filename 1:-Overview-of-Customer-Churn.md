@@ -2,6 +2,8 @@
 
 Customer churn, also termed customer attrition, refers to customers discontinuing their association with a company or ceasing to use its services or products. In the banking sector, customer churn occurs when account holders close their accounts or shift to another bank for their financial requirements. 
 
+![Customer Churn](https://drive.google.com/uc?export=download&id=1JPGMwmjhWzZDed9sIiyrUIx6ggetyrd8)
+
 # 💸 Importance of Predicting Customer Churn for Banks
 
 Predicting customer churn holds significant importance for banks due to various reasons:
