@@ -20,7 +20,7 @@ As the dataset grows, our current infrastructure has shown signs of strain, part
 The current version of the dashboard offers limited customization options for users, which can hinder the user experience for those needing more tailored analytical tools.
 
 # Proposed Enhancements
-The points listed below states possible improvements that can be made to our solution.
+The points listed below states possible improvements that can be made to our solution. Please note this list is not exhaustive and can be 
 
 ## Model Improvements
 * Incorporating Additional Data Sources: Enhancing the model's predictive accuracy by integrating more diverse datasets.
