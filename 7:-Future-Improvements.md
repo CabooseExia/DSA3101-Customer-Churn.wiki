@@ -25,6 +25,9 @@ As the dataset grows, our current infrastructure has shown signs of strain, part
 The current version of the dashboard offers limited customization options for users, which can hinder the user experience for those needing more tailored analytical tools.
 
 # Proposed Enhancements
+
+![Improvements](https://drive.google.com/uc?export=download&id=1pS4PNS4RzNQSoNrlRy5v4V2S_r_FnK_r)
+
 The points listed below states possible improvements that can be made to our solution. Please note this list is not exhaustive and can be subjected to future changes:
 
 ## Model Improvements
