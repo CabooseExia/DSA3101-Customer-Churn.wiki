@@ -18,6 +18,8 @@ Data used is synthesized and the code used can be found in the Data_Synthesis fo
 
 ![Lifecycle](https://drive.google.com/uc?export=download&id=1FEZalIHhhxycJsAHAoszWxu_82FYfIgG)
 
+<img src="https://drive.google.com/uc?export=download&id=1IkP6UOE4EpjQRAtqJlceap3Lq8n2bm_E" width="200"/> <img src="https://drive.google.com/uc?export=download&id=1dMxLqVjxm7Awh7F7T6nyd66eLWIfRWjr" width="200"/>
+
 ![Persona 1](https://drive.google.com/uc?export=download&id=1IkP6UOE4EpjQRAtqJlceap3Lq8n2bm_E) ![Persona 2](https://drive.google.com/uc?export=download&id=1dMxLqVjxm7Awh7F7T6nyd66eLWIfRWjr)
 
 # Model Training
