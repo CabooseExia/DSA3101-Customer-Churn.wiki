@@ -55,16 +55,7 @@ Below are the various key performance indicators (KPIs) and data visualizations 
 
 ![Engagement Analytics 2](https://drive.google.com/uc?export=download&id=1wrvK9x7qBDLgcq6vPwf3jyBREJoVyYrp)
 
-* Top 3 Panels
-  1. **Most Prominent Persona(s).** It helps you to understand which persona is most represented so that you can guide targeted marketing strategies and product development.
-  2. **Average NPS score.** It is an indicator of customer satisfaction and loyalty based on their likelihood to recommend your product or service. An NPS score can range from 0-10, with scores above 5 generally indicating positive customer loyalty.
-  3. **Happiness Index.** Use this index to get a quick sense of customer satisfaction. Happiness Index can range from 0-1, with scores above 0.5 generally indicating overall customer happiness.
-
-* Bottom 4 Panels
-  1. **Customer Counts and Likelihood of Churn by Persona.** This visual combines a bar and line graph. The bars represent the customer count for each persona, and the line indicates the churn likelihood.
-  2. **Customer NPS Scores Distribution.** A histogram showing the distribution of customer NPS scores.
-  3. **Distribution of Customer Happiness.** A pie chart showing the distribution of customer happiness.
-  4. **Density of NPS vs. Churn Likelihood.** A heat map showing how many customers fall in each NPS and Churn Likelihood range.
+Upon applying filter in the 'Engagement Analytics', it presents an array of panels that intuitively showcase the key metrics and distributions within your customer base. The top three panels offer a high-level view of the most prominent customer personas, NPS score, and overall happiness — critical indicators for shaping your business strategies. Below, a series of visual representations provide insights into customer engagement, highlighting the distribution of NPS scores and customer happiness, as well as the interplay between loyalty metrics and churn probability. 
 
 ## Demographics Hub Tab
 
@@ -73,6 +64,7 @@ Below are the various key performance indicators (KPIs) and data visualizations 
 * Customer Persona Type: Here you can select the customer persona you want to focus on.
 * Customer Happiness: This filter lets you select whether your selected customer base is happy/unhappy.
 * Customer Influence: This filter lets you select whether your selected customer base is an influencer/non-influencer.
-* Analyze Button: Once you've set your desired filters, click the blue 'Analyze!' button to execute the query. The selected data will provide you with the insights necessary to make informed decisions regarding marketing strategies, product improvements, or customer service enhancements.
 
 ![Demographics Hub 2](https://drive.google.com/uc?export=download&id=1-stRoDQFGPubPY5BdRS3r3vYQg6mFccu)
+
+Upon applying filters in the Demographics Hub, you'll be presented with a dynamic results page that offers a snapshot of vital customer metrics and demographic distributions. This at-a-glance overview includes panels that display key statistics such as total customer count, average tenure, and brand satisfaction scores, alongside graphical representations that break down the population by age, gender, and product engagement. Whether you’re evaluating marketing effectiveness or assessing customer diversity, these visual summaries are geared to help you understand and leverage customer data to inform business strategies.
