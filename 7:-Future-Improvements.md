@@ -1,9 +1,9 @@
-# **Purpose of this Page**
+# Purpose of this Page
 The main focus of this page is to state current limitations of our solution, as well as future improvements that could be implemented to enhance future iterations. 
 
 We highly value any feedback and contribution from our users, if you have any suggestions, feel free to share your ideas under our "Collaboration" page!
 
-# **Current Limitations**
+# Current Limitations
 
 In our pursuit of providing the most effective customer churn analysis tool, we have identified several areas where our current dashboard can be improved:
 
@@ -18,3 +18,29 @@ As the dataset grows, our current infrastructure has shown signs of strain, part
 
 4. Limited Customization
 The current version of the dashboard offers limited customization options for users, which can hinder the user experience for those needing more tailored analytical tools.
+
+# Proposed Enhancements
+The points listed below states possible improvements that can be made to our solution.
+
+## Model Improvements
+* Incorporating Additional Data Sources: Enhancing the model's predictive accuracy by integrating more diverse datasets.
+* Advanced Analytical Techniques: Exploring the use of more complex models or newer machine learning algorithms that could improve predictive performance.
+* Real-time Data Processing: Implementing the capability to handle real-time data for dynamic churn predictions.
+
+## Feature Expansion
+* User Customization Options: Allowing users to customize what data they view and how they view it.
+* Expanded Metrics: Including more granular metrics for deeper insights, such as customer satisfaction scores or interaction frequencies.
+* Additional Personas: Developing more nuanced personas based on deeper behavioral analyses.
+
+## Usability Enhancements
+* Interactive Tutorials: Creating guided tours within the app to help new users learn how to navigate and use the dashboard effectively.
+* Mobile Responsiveness: Ensuring the dashboard is fully functional on mobile devices to increase accessibility.
+* Localization: Adding multi-language support to cater to a global audience.
+
+## Technical Improvements
+* Performance Optimization: Reducing load times and improving response speed of the dashboard.
+* Security Measures: Enhancing data security protocols to protect sensitive information.
+* Cloud Integration: Facilitating seamless cloud integration for better data management and scalability.
+
+# Call for Contributions
+We are always looking for talented individuals to help us improve the customer churn dashboard. Here are several ways you can contribute:
