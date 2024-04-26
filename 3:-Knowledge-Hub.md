@@ -79,3 +79,5 @@ The utilization of an ensemble approach, coupled with the aggregation of probabi
 
 # 🎭 Model Performance
 ![Model performance](https://drive.google.com/uc?export=download&id=1wABG6re-CVm42EmjM0Jarsf6v3xCt48C)
+
+The performance metrics were calculated for each classification, and the average of the values were taken as an evaluation of the overall model. The overall model yielded an average accuracy of 78% which is considered to be a decent performance.
