@@ -8,7 +8,9 @@ We highly value any feedback and contribution from our users, if you have any su
 In our pursuit of providing the most effective customer churn analysis tool, we have identified several areas where our current dashboard can be improved:
 
 1. Model Accuracy 
-> While our models provide a good baseline, their predictive accuracy can vary significantly with underrepresented demographic groups in the training data. This could lead to biased predictions and misinformed decisions.
+
+***
+While our models provide a good baseline, their predictive accuracy can vary significantly with underrepresented demographic groups in the training data. This could lead to biased predictions and misinformed decisions.
 
 2. Data Coverage
 Our current dataset only includes customers from Singapore, which limits our understanding and predictive power for users from other regions.
@@ -45,3 +47,4 @@ The points listed below states possible improvements that can be made to our sol
 # Call for Contributions
 We are always looking for talented individuals to help us improve the customer churn dashboard. Here are several ways you can contribute:
 1. Our [Subreddit!](https://www.reddit.com/r/GXSmartChurn/)
+***
