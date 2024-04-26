@@ -95,3 +95,6 @@ For each algorithm, four models are trained and tuned with the training data, fo
 
 **Final Prediction:** The culmination of the predictive process involves selecting the class with the highest average probability as the final prediction. By identifying the class with the greatest likelihood, the model effectively predicts the customer's churn status.
 The utilization of an ensemble approach, coupled with the aggregation of probabilities across multiple models, enhances the robustness and reliability of the predictions. This methodology enables a comprehensive analysis of customer churn behavior, empowering businesses to proactively address potential churn risks and implement targeted retention strategies.
+
+# Model Performance
+![Model performance](https://drive.google.com/uc?export=download&id=1wABG6re-CVm42EmjM0Jarsf6v3xCt48C)
