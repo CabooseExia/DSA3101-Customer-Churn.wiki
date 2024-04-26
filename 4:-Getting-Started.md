@@ -44,7 +44,7 @@ This command downloads the project to your computer.
 
 Once the project folder is downloaded to your computer, use the cd command in your terminal or command prompt to navigate to the directory where the docker-compose.yml file is located. This file contains the configuration for the GXSmartChurn project's Docker setup.
 
-'cd path_to_the_project_repo/DSA3101-Customer-Churn'
+`cd path_to_the_project_repo/DSA3101-Customer-Churn`
 
 7. 
 
