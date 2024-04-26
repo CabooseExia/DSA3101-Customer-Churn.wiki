@@ -62,7 +62,11 @@ Execute the following command to set up the project environment. This command bu
 
 After the setup process is complete, you'll see a URL where the app is running. Open a web browser and go to http://127.0.0.1:5003/ or http://localhost:5003/ to use the frontend web application. 
 
+![Docker1](https://drive.google.com/uc?export=download&id=1xHY00JYDEw09Kdvome-g08MzEYYSkeGi)
+
 Alternatively, you can open Docker Desktop to see the containers running. Look for the container mapped to port 5003, and click on it to open the application in your web browser.
+
+![Docker2](https://drive.google.com/uc?export=download&id=1afvz-WH7h6WLJfQAumi5vgH3NSRxENO_)
 
 10. **Congratulations!** 
 
