@@ -14,58 +14,58 @@ Given the multi-class nature of the classification task, four distinct classific
 # Data Synthesis
 Data used is synthesized and the code used can be found in the DataSynthesis folder. The synthesized data can be found in the DataSynthesis > Data > final folder. Here are the finalized Features and their types:
 
-Gender                               object
-Age                                   int32
-Tenure                                int32
-Balance                             float64
-NumOfProducts                         int64
-EstimatedSalary                       int32
-Exited                                int64
-CustomerId                            int32
-ChurnDate                    datetime64[ns]
-MonthsInactive                      float64
-TransactionFreq                       int32
-TransactionAmt                      float64
-ServiceSupportFrequency               int32
-NPS                                 float64
-Education                            object
-EmploymentStatus                     object
-MaritalStatus                        object
-HousingStatus                        object
-Dependants                            int32
-MarketingOffersAcceptance           float64
-PaymentMethod                        object
-BrandSatisfaction                     int32
-FeatureSatisfaction                   int32
-SupportSatisfaction                   int32
-FeatureSupportFrequency               int32
-LoanAmt                             float64
-IncomeSource                         object
-Retention                           float64
-ChangeInBehaviourMkt                float64
-ChangeInBehaviourCust               float64
-PrevLifecycle                        object
-CurrLifecycle                        object
-Happiness                             int64
-SocialInfluencer                      int64
-Savings Savant                      float64
-Digital Dynamos                     float64
-Trustee Tribe                       float64
-N_Savings Savant                    float64
-N_Digital Dynamos                   float64
-N_Trustee Tribe                     float64
-FirstPersona                         object
-SecondPersona                        object
-ThirdPersona                         object
-CombinedPersonas                     object
-PrevLifecycle_Active                  int32
-PrevLifecycle_Churned                 int32
-PrevLifecycle_Dormant                 int32
-PrevLifecycle_Reactivated             int32
-CurrLifecycle_Active                  int32
-CurrLifecycle_Churned                 int32
-CurrLifecycle_Dormant                 int32
-CurrLifecycle_Reactivated             int32
+Gender                               object <br />
+Age                                   int32 <br />
+Tenure                                int32 <br />
+Balance                             float64 <br />
+NumOfProducts                         int64 <br />
+EstimatedSalary                       int32 <br />
+Exited                                int64 <br />
+CustomerId                            int32 <br />
+ChurnDate                    datetime64[ns] <br />
+MonthsInactive                      float64 <br />
+TransactionFreq                       int32 <br />
+TransactionAmt                      float64 <br />
+ServiceSupportFrequency               int32 <br />
+NPS                                 float64 <br />
+Education                            object <br />
+EmploymentStatus                     object <br />
+MaritalStatus                        object <br />
+HousingStatus                        object <br />
+Dependants                            int32 <br />
+MarketingOffersAcceptance           float64 <br />
+PaymentMethod                        object <br />
+BrandSatisfaction                     int32 <br />
+FeatureSatisfaction                   int32 <br />
+SupportSatisfaction                   int32 <br />
+FeatureSupportFrequency               int32 <br />
+LoanAmt                             float64 <br />
+IncomeSource                         object <br />
+Retention                           float64 <br />
+ChangeInBehaviourMkt                float64 <br />
+ChangeInBehaviourCust               float64 <br />
+PrevLifecycle                        object <br />
+CurrLifecycle                        object <br />
+Happiness                             int64 <br />
+SocialInfluencer                      int64 <br />
+Savings Savant                      float64 <br />
+Digital Dynamos                     float64 <br />
+Trustee Tribe                       float64 <br />
+N_Savings Savant                    float64 <br />
+N_Digital Dynamos                   float64 <br />
+N_Trustee Tribe                     float64 <br />
+FirstPersona                         object <br />
+SecondPersona                        object <br />
+ThirdPersona                         object <br />
+CombinedPersonas                     object <br />
+PrevLifecycle_Active                  int32 <br />
+PrevLifecycle_Churned                 int32 <br />
+PrevLifecycle_Dormant                 int32 <br />
+PrevLifecycle_Reactivated             int32 <br />
+CurrLifecycle_Active                  int32 <br />
+CurrLifecycle_Churned                 int32 <br />
+CurrLifecycle_Dormant                 int32 <br />
+CurrLifecycle_Reactivated             int32 <br />
 
 
 # Model Training
