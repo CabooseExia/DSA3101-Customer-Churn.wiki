@@ -115,5 +115,19 @@ You've successfully set up your project environment. If you have any questions o
     - docker-compose.yaml
     - requirements.txt
   - Models/
+    - .ipynb_checkpoints/
+    - Customer Churn Prediction.ipynb
+    - Customer Churn Prediction.py
+    - Dockerfile
+    - FeatureDropped.json
+    - Model Training.ipynb
+    - Model Training.py
+    - Models.json
+    - Predicted_Data.csv
+    - README.md
+    - Report_Dict.json
+    - requirements.txt
+    - test.csv
+    - train.csv
 - README.md
 - docker-compose.yaml
