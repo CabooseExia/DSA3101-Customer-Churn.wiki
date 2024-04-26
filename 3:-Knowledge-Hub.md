@@ -35,7 +35,7 @@ Lifecycle describes the status of the customer at that point in time, reflective
 
 4. Churned: Customer has closed their account in GXS
 
-![Lifecycle](https://drive.google.com/uc?export=download&id=1FEZalIHhhxycJsAHAoszWxu_82FYfIgG)
+![Lifecycle](https://drive.google.com/drive/u/1/folders/1iO5Lz_Wc70HO-WATjGAZvuOWXdg2XoHQ)
 
 ## Customer Personas 
 
